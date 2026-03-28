@@ -1,0 +1,455 @@
+{
+    "rice": {
+        "soil_types": [
+            "clayey",
+            "loamy",
+            "alluvial"
+        ],
+        "water_need": "high",
+        "crop_cost": 28000,
+        "fertilizer_cost": 5000,
+        "expected_profit": 50000
+    },
+    "wheat": {
+        "soil_types": [
+            "loamy",
+            "alluvial"
+        ],
+        "water_need": "medium",
+        "crop_cost": 20000,
+        "fertilizer_cost": 4000,
+        "expected_profit": 40000
+    },
+    "maize": {
+        "soil_types": [
+            "loamy",
+            "sandy",
+            "red"
+        ],
+        "water_need": "medium",
+        "crop_cost": 18000,
+        "fertilizer_cost": 3500,
+        "expected_profit": 35000
+    },
+    "barley": {
+        "soil_types": [
+            "loamy",
+            "sandy"
+        ],
+        "water_need": "low",
+        "crop_cost": 15000,
+        "fertilizer_cost": 3000,
+        "expected_profit": 28000
+    },
+    "millet": {
+        "soil_types": [
+            "sandy",
+            "red"
+        ],
+        "water_need": "low",
+        "crop_cost": 12000,
+        "fertilizer_cost": 2000,
+        "expected_profit": 25000
+    },
+    "sorghum": {
+        "soil_types": [
+            "sandy",
+            "red"
+        ],
+        "water_need": "low",
+        "crop_cost": 14000,
+        "fertilizer_cost": 2500,
+        "expected_profit": 27000
+    },
+    "oats": {
+        "soil_types": [
+            "loamy"
+        ],
+        "water_need": "medium",
+        "crop_cost": 16000,
+        "fertilizer_cost": 3000,
+        "expected_profit": 30000
+    },
+    "soybean": {
+        "soil_types": [
+            "loamy",
+            "black"
+        ],
+        "water_need": "medium",
+        "crop_cost": 22000,
+        "fertilizer_cost": 4000,
+        "expected_profit": 42000
+    },
+    "groundnut": {
+        "soil_types": [
+            "sandy",
+            "loamy"
+        ],
+        "water_need": "low",
+        "crop_cost": 20000,
+        "fertilizer_cost": 3500,
+        "expected_profit": 38000
+    },
+    "sunflower": {
+        "soil_types": [
+            "loamy",
+            "sandy"
+        ],
+        "water_need": "medium",
+        "crop_cost": 21000,
+        "fertilizer_cost": 4000,
+        "expected_profit": 39000
+    },
+    "mustard": {
+        "soil_types": [
+            "loamy",
+            "alluvial"
+        ],
+        "water_need": "low",
+        "crop_cost": 17000,
+        "fertilizer_cost": 3000,
+        "expected_profit": 32000
+    },
+    "sesame": {
+        "soil_types": [
+            "sandy",
+            "loamy"
+        ],
+        "water_need": "low",
+        "crop_cost": 16000,
+        "fertilizer_cost": 2500,
+        "expected_profit": 30000
+    },
+    "chickpea": {
+        "soil_types": [
+            "loamy",
+            "sandy"
+        ],
+        "water_need": "low",
+        "crop_cost": 16000,
+        "fertilizer_cost": 2500,
+        "expected_profit": 30000
+    },
+    "lentil": {
+        "soil_types": [
+            "loamy",
+            "alluvial"
+        ],
+        "water_need": "low",
+        "crop_cost": 15000,
+        "fertilizer_cost": 2500,
+        "expected_profit": 28000
+    },
+    "pigeonpea": {
+        "soil_types": [
+            "loamy",
+            "red"
+        ],
+        "water_need": "low",
+        "crop_cost": 18000,
+        "fertilizer_cost": 3000,
+        "expected_profit": 35000
+    },
+    "blackgram": {
+        "soil_types": [
+            "loamy",
+            "sandy"
+        ],
+        "water_need": "low",
+        "crop_cost": 15000,
+        "fertilizer_cost": 2500,
+        "expected_profit": 28000
+    },
+    "greengram": {
+        "soil_types": [
+            "loamy",
+            "sandy"
+        ],
+        "water_need": "low",
+        "crop_cost": 15000,
+        "fertilizer_cost": 2500,
+        "expected_profit": 28000
+    },
+    "cotton": {
+        "soil_types": [
+            "black"
+        ],
+        "water_need": "medium",
+        "crop_cost": 30000,
+        "fertilizer_cost": 6000,
+        "expected_profit": 60000
+    },
+    "jute": {
+        "soil_types": [
+            "alluvial"
+        ],
+        "water_need": "high",
+        "crop_cost": 30000,
+        "fertilizer_cost": 5000,
+        "expected_profit": 60000
+    },
+    "sugarcane": {
+        "soil_types": [
+            "loamy",
+            "alluvial"
+        ],
+        "water_need": "high",
+        "crop_cost": 35000,
+        "fertilizer_cost": 7000,
+        "expected_profit": 70000
+    },
+    "tomato": {
+        "soil_types": [
+            "loamy",
+            "sandy"
+        ],
+        "water_need": "medium",
+        "crop_cost": 25000,
+        "fertilizer_cost": 5000,
+        "expected_profit": 50000
+    },
+    "potato": {
+        "soil_types": [
+            "loamy",
+            "sandy"
+        ],
+        "water_need": "medium",
+        "crop_cost": 23000,
+        "fertilizer_cost": 4500,
+        "expected_profit": 45000
+    },
+    "onion": {
+        "soil_types": [
+            "loamy",
+            "sandy"
+        ],
+        "water_need": "medium",
+        "crop_cost": 22000,
+        "fertilizer_cost": 4000,
+        "expected_profit": 42000
+    },
+    "garlic": {
+        "soil_types": [
+            "loamy",
+            "sandy"
+        ],
+        "water_need": "low",
+        "crop_cost": 20000,
+        "fertilizer_cost": 3500,
+        "expected_profit": 38000
+    },
+    "cabbage": {
+        "soil_types": [
+            "loamy"
+        ],
+        "water_need": "medium",
+        "crop_cost": 24000,
+        "fertilizer_cost": 4500,
+        "expected_profit": 46000
+    },
+    "cauliflower": {
+        "soil_types": [
+            "loamy"
+        ],
+        "water_need": "medium",
+        "crop_cost": 25000,
+        "fertilizer_cost": 4500,
+        "expected_profit": 47000
+    },
+    "brinjal": {
+        "soil_types": [
+            "loamy"
+        ],
+        "water_need": "medium",
+        "crop_cost": 26000,
+        "fertilizer_cost": 5000,
+        "expected_profit": 48000
+    },
+    "chili": {
+        "soil_types": [
+            "loamy",
+            "sandy"
+        ],
+        "water_need": "medium",
+        "crop_cost": 27000,
+        "fertilizer_cost": 5000,
+        "expected_profit": 50000
+    },
+    "okra": {
+        "soil_types": [
+            "loamy",
+            "sandy"
+        ],
+        "water_need": "medium",
+        "crop_cost": 20000,
+        "fertilizer_cost": 4000,
+        "expected_profit": 40000
+    },
+    "spinach": {
+        "soil_types": [
+            "loamy"
+        ],
+        "water_need": "low",
+        "crop_cost": 15000,
+        "fertilizer_cost": 2500,
+        "expected_profit": 28000
+    },
+    "lettuce": {
+        "soil_types": [
+            "loamy"
+        ],
+        "water_need": "medium",
+        "crop_cost": 22000,
+        "fertilizer_cost": 4000,
+        "expected_profit": 42000
+    },
+    "carrot": {
+        "soil_types": [
+            "sandy",
+            "loamy"
+        ],
+        "water_need": "medium",
+        "crop_cost": 20000,
+        "fertilizer_cost": 3500,
+        "expected_profit": 40000
+    },
+    "radish": {
+        "soil_types": [
+            "sandy",
+            "loamy"
+        ],
+        "water_need": "low",
+        "crop_cost": 15000,
+        "fertilizer_cost": 2500,
+        "expected_profit": 28000
+    },
+    "banana": {
+        "soil_types": [
+            "loamy",
+            "alluvial"
+        ],
+        "water_need": "high",
+        "crop_cost": 40000,
+        "fertilizer_cost": 8000,
+        "expected_profit": 80000
+    },
+    "mango": {
+        "soil_types": [
+            "loamy"
+        ],
+        "water_need": "medium",
+        "crop_cost": 50000,
+        "fertilizer_cost": 9000,
+        "expected_profit": 90000
+    },
+    "grapes": {
+        "soil_types": [
+            "loamy"
+        ],
+        "water_need": "medium",
+        "crop_cost": 45000,
+        "fertilizer_cost": 8000,
+        "expected_profit": 85000
+    },
+    "apple": {
+        "soil_types": [
+            "loamy"
+        ],
+        "water_need": "medium",
+        "crop_cost": 60000,
+        "fertilizer_cost": 10000,
+        "expected_profit": 100000
+    },
+    "papaya": {
+        "soil_types": [
+            "loamy",
+            "sandy"
+        ],
+        "water_need": "medium",
+        "crop_cost": 30000,
+        "fertilizer_cost": 6000,
+        "expected_profit": 60000
+    },
+    "guava": {
+        "soil_types": [
+            "loamy"
+        ],
+        "water_need": "low",
+        "crop_cost": 25000,
+        "fertilizer_cost": 5000,
+        "expected_profit": 50000
+    },
+    "pineapple": {
+        "soil_types": [
+            "sandy"
+        ],
+        "water_need": "medium",
+        "crop_cost": 30000,
+        "fertilizer_cost": 6000,
+        "expected_profit": 60000
+    },
+    "tea": {
+        "soil_types": [
+            "laterite"
+        ],
+        "water_need": "high",
+        "crop_cost": 50000,
+        "fertilizer_cost": 9000,
+        "expected_profit": 95000
+    },
+    "coffee": {
+        "soil_types": [
+            "laterite"
+        ],
+        "water_need": "medium",
+        "crop_cost": 55000,
+        "fertilizer_cost": 10000,
+        "expected_profit": 100000
+    },
+    "rubber": {
+        "soil_types": [
+            "laterite"
+        ],
+        "water_need": "high",
+        "crop_cost": 60000,
+        "fertilizer_cost": 10000,
+        "expected_profit": 110000
+    },
+    "turmeric": {
+        "soil_types": [
+            "loamy"
+        ],
+        "water_need": "medium",
+        "crop_cost": 28000,
+        "fertilizer_cost": 5000,
+        "expected_profit": 55000
+    },
+    "ginger": {
+        "soil_types": [
+            "loamy"
+        ],
+        "water_need": "medium",
+        "crop_cost": 30000,
+        "fertilizer_cost": 5000,
+        "expected_profit": 60000
+    },
+    "cassava": {
+        "soil_types": [
+            "sandy"
+        ],
+        "water_need": "low",
+        "crop_cost": 20000,
+        "fertilizer_cost": 3500,
+        "expected_profit": 40000
+    },
+    "sweet_potato": {
+        "soil_types": [
+            "sandy",
+            "loamy"
+        ],
+        "water_need": "low",
+        "crop_cost": 18000,
+        "fertilizer_cost": 3000,
+        "expected_profit": 35000
+    }
+}
