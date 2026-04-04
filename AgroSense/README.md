@@ -133,22 +133,22 @@ AgroSense/
    npm run dev
    ```
 
-   The frontend will run on **http://localhost:5173**
+   The frontend will start a local development server.
 
-   Open your browser and visit: **http://localhost:5173**
+   Open your browser and visit the URL displayed in your terminal.
 
 ## 🎯 Usage
 
 ### 1. Register an Account
 
-- Go to **http://localhost:5173/register**
+- Open the application and navigate to the **Register** page (`/register`)
 - Fill in your name, email, and password
 - Click "Create Account"
 - You'll be automatically logged in and redirected to the dashboard
 
 ### 2. Login
 
-- Go to **http://localhost:5173/login**
+- Open the application and navigate to the **Login** page (`/login`)
 - Enter your email and password
 - Click "Sign In"
 
