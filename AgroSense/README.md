@@ -106,14 +106,14 @@ AgroSense/
    python app.py
    ```
    
-   The backend will run on **http://127.0.0.1:5000**
+   The backend will start and display its running URL.
 
-   You should see:
+   You should see something like:
    ```
    Looking for model at: ...
    Model loaded successfully from model.pkl
    Database initialized successfully
-   * Running on http://127.0.0.1:5000
+   * Running on http://[your-local-address]:[port]
    ```
 
 ### Step 2: Frontend Setup
@@ -211,7 +211,7 @@ The production build will be in `frontend/dist/`
 
 - **Database**: SQLite database (`database.db`) is automatically created in the backend folder on first run
 - **Sessions**: User sessions are stored server-side using Flask sessions
-- **CORS**: Backend is configured to accept requests from `http://localhost:5173` and `http://127.0.0.1:5173`
+- **CORS**: Backend is configured to accept requests from the frontend application
 - **Model**: Ensure your `model.pkl` file is compatible with scikit-learn and expects 7 features in order: [N, P, K, temperature, humidity, ph, rainfall]
 
 ## 🐛 Troubleshooting
@@ -227,14 +227,14 @@ The production build will be in `frontend/dist/`
 - Check that scikit-learn is installed: `pip install scikit-learn`
 - Restart the backend server
 
-**"Port 5000 already in use"**
-- Stop any other application using port 5000
-- Or change the port in `app.py`: `app.run(host="127.0.0.1", port=5001)`
+**"Port already in use"**
+- Stop any other application using the required port
+- Or change the port configuration in `app.py`
 
 ### Frontend Issues
 
 **"Cannot reach the server"**
-- Make sure the backend is running on port 5000
+- Make sure the backend is running and the port matches
 - Check that both servers are running simultaneously
 
 **"npm install fails"**
