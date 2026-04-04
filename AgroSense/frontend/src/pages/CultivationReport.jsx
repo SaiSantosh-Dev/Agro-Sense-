@@ -18,7 +18,9 @@ const CultivationReport = () => {
         }
 
         const payload = JSON.parse(payloadStr);
-        setCrop(payload.crop);
+        // Capitalize the crop name
+        const capitalizedCrop = payload.crop ? payload.crop.split(' ').map(word => word.charAt(0).toUpperCase() + word.slice(1).toLowerCase()).join(' ') : '';
+        setCrop(capitalizedCrop);
 
         const response = await api.post('/crop-plan', payload);
         
@@ -43,7 +45,7 @@ const CultivationReport = () => {
       <div className="w-full max-w-4xl bg-white shadow-xl rounded-2xl overflow-hidden border border-gray-100">
         
         {/* Header Ribbon */}
-        <div className="bg-agro-green-700 text-white px-8 py-6 flex justify-between items-center print:hidden">
+        <div className="bg-gradient-to-r from-agro-green-800 to-accent-teal-700 text-white px-8 py-6 flex justify-between items-center print:hidden shadow-md">
           <div>
             <h1 className="text-3xl font-extrabold tracking-tight">AI Cultivation Plan</h1>
             <p className="text-agro-green-100 mt-1">
@@ -53,7 +55,7 @@ const CultivationReport = () => {
           <button 
             onClick={() => window.print()} 
             disabled={loading || error}
-            className="bg-white text-agro-green-800 font-bold py-2 px-6 rounded shadow hover:bg-gray-100 transition-colors disabled:opacity-50 flex items-center gap-2"
+            className="btn-secondary flex items-center gap-2"
           >
             🖨️ Print PDF
           </button>
